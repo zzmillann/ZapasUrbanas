@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Tienda Pro - Zapatillas</title>
+		<link rel="stylesheet" href="styles.css">
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="container header-inner">
+				<a class="logo" href="#">TiendaPro</a>
+				<nav class="main-nav">
+					<ul>
+						<li><a href="#inicio">Inicio</a></li>
+						<li><a href="#marcas">Marcas</a></li>
+						<li><a href="#productos">Productos</a></li>
+						<li><a href="#comparativa">Comparativa</a></li>
+						<li><a href="#contacto">Contacto</a></li>
+					</ul>
+				</nav>
+				<div class="cart">
+					<button id="cart-btn" aria-label="Ver carrito">Carrito (<span id="cart-count">0</span>)</button>
+				</div>
+			</div>
+		</header>
+
+		<main>
+			<section id="inicio" class="hero">
+				<div class="container hero-inner">
+					<h1>Las mejores zapatillas. Marcas originales: Nike, Adidas y Puma</h1>
+					<p>Encuentra tus modelos favoritos con envío rápido y garantía de autenticidad.</p>
+					<a class="btn primary" href="#productos">Ver productos</a>
+				</div>
+			</section>
+
+			<section id="marcas" class="brands container">
+				<h2>Nuestras marcas</h2>
+				<div class="brand-list">
+					<figure>
+						<img src="https://images.unsplash.com/photo-1528701800489-476b6b7b37d9?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=5f3a5a3a0b1e1e6a" alt="Nike"/>
+						<figcaption>Nike</figcaption>
+					</figure>
+					<figure>
+						<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=2f2a0e2d6a7f5b2c" alt="Adidas"/>
+						<figcaption>Adidas</figcaption>
+					</figure>
+					<figure>
+						<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=9f6b3b0c1a2d5f6e" alt="Puma"/>
+						<figcaption>Puma</figcaption>
+					</figure>
+				</div>
+			</section>
+
+			<section id="productos" class="container products">
+				<h2>Galería de productos</h2>
+				<p class="muted">Haz clic en "Añadir al carrito" para simular la acción.</p>
+				<div class="product-grid">
+					<article class="product-card">
+						<figure>
+							<img src="https://images.unsplash.com/photo-1606813902827-0f1d1a8f8a3e?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=8b9e3c57f7b6c3c2" alt="Nike Air"/>
+							<figcaption>Nike Air Zoom</figcaption>
+						</figure>
+						<div class="product-info">
+							<p class="brand">Nike</p>
+							<p class="price">€129.99</p>
+							<div class="product-actions">
+								<button class="btn secondary add-cart">Añadir al carrito</button>
+								<button class="btn primary buy-now">Comprar</button>
+							</div>
+						</div>
+					</article>
+
+					<article class="product-card">
+						<figure>
+							<img src="https://images.unsplash.com/photo-1585386959984-a415522a1d6a?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=3d6c7fcd4b5ef7a9" alt="Adidas Ultra"/>
+							<figcaption>Adidas UltraBoost</figcaption>
+						</figure>
+						<div class="product-info">
+							<p class="brand">Adidas</p>
+							<p class="price">€149.00</p>
+							<div class="product-actions">
+								<button class="btn secondary add-cart">Añadir al carrito</button>
+								<button class="btn primary buy-now">Comprar</button>
+							</div>
+						</div>
+					</article>
+
+					<article class="product-card">
+						<figure>
+							<img src="https://images.unsplash.com/photo-1526178617650-8d4b8a0640d1?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=1a2b3c4d5e6f7a8b" alt="Puma Runner"/>
+							<figcaption>Puma Runner Pro</figcaption>
+						</figure>
+						<div class="product-info">
+							<p class="brand">Puma</p>
+							<p class="price">€99.50</p>
+							<div class="product-actions">
+								<button class="btn secondary add-cart">Añadir al carrito</button>
+								<button class="btn primary buy-now">Comprar</button>
+							</div>
+						</div>
+					</article>
+
+					<article class="product-card">
+						<figure>
+							<img src="https://images.unsplash.com/photo-1585386955023-6b1b3f5f5b2d?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=6f5e4d3c2b1a0e9f" alt="Nike Classic"/>
+							<figcaption>Nike Classic</figcaption>
+						</figure>
+						<div class="product-info">
+							<p class="brand">Nike</p>
+							<p class="price">€79.99</p>
+							<div class="product-actions">
+								<button class="btn secondary add-cart">Añadir al carrito</button>
+								<button class="btn primary buy-now">Comprar</button>
+							</div>
+						</div>
+					</article>
+
+					<article class="product-card">
+						<figure>
+							<img src="https://images.unsplash.com/photo-1519741496073-1f0d4e8d5f3a?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=abc123def4567890" alt="Adidas Street"/>
+							<figcaption>Adidas Street</figcaption>
+						</figure>
+						<div class="product-info">
+							<p class="brand">Adidas</p>
+							<p class="price">€89.00</p>
+							<div class="product-actions">
+								<button class="btn secondary add-cart">Añadir al carrito</button>
+								<button class="btn primary buy-now">Comprar</button>
+							</div>
+						</div>
+					</article>
+
+				</div>
+			</section>
+
+			<section id="comparativa" class="container comparativa">
+				<h2>Tabla comparativa</h2>
+				<div class="table-wrap">
+					<table>
+						<thead>
+							<tr>
+								<th>Modelo</th>
+								<th>Marca</th>
+								<th>Precio</th>
+								<th>Disponibilidad</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td>Nike Air Zoom</td>
+								<td>Nike</td>
+								<td>€129.99</td>
+								<td class="in-stock">En stock</td>
+							</tr>
+							<tr>
+								<td>Adidas UltraBoost</td>
+								<td>Adidas</td>
+								<td>€149.00</td>
+								<td class="limited">Pocas unidades</td>
+							</tr>
+							<tr>
+								<td>Puma Runner Pro</td>
+								<td>Puma</td>
+								<td>€99.50</td>
+								<td class="out">Agotado</td>
+							</tr>
+							<tr>
+								<td>Nike Classic</td>
+								<td>Nike</td>
+								<td>€79.99</td>
+								<td class="in-stock">En stock</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+
+			<section id="contacto" class="container contacto">
+				<h2>Contacto</h2>
+				<div class="contact-grid">
+					<form id="contact-form" class="contact-form">
+						<label for="name">Nombre</label>
+						<input type="text" id="name" name="name" required>
+
+						<label for="email">Correo electrónico</label>
+						<input type="email" id="email" name="email" required>
+
+						<fieldset class="fav-type">
+							<legend>Tipo de zapatilla favorita</legend>
+							<select name="fav" id="fav">
+								<option value="running">Running</option>
+								<option value="casual">Casual</option>
+								<option value="basket">Basket</option>
+								<option value="training">Training</option>
+							</select>
+						</fieldset>
+
+						<label for="comments">Comentarios</label>
+						<textarea id="comments" name="comments" rows="4"></textarea>
+
+						<button type="submit" class="btn primary">Enviar</button>
+					</form>
+
+					<div class="video-wrapper">
+						<h3>Video destacado</h3>
+						<div class="video-container">
+							<iframe width="560" height="315" src="https://www.youtube.com/embed/7mG6zVq3D7E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+						</div>
+					</div>
+				</div>
+			</section>
+
+		</main>
+
+		<footer class="site-footer">
+			<div class="container">
+				<p>&copy; 2025 TiendaPro. Todos los derechos reservados.</p>
+			</div>
+		</footer>
+
+	</body>
+</html>

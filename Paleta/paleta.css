@@ -1,0 +1,7 @@
+:root {
+  --color-primario: #2cd4d9;   /* azul */
+  --color-terciario: #5333ed;
+  --color-secundario: #272727; /* gris duro */
+  --color-texto: #ffffff;      /* gris claro */
+  --color-fondo: #000000;      /* gris oscuro */
+}
